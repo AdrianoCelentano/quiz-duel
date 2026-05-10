@@ -1,0 +1,55 @@
+{
+  "rowValues": [100, 200, 300, 400, 500],
+  "categories": [
+    {
+      "name": "Geography",
+      "questions": [
+        { "prompt": "Capital of France", "options": ["Paris", "Lyon", "Marseille", "Nice"] },
+        { "prompt": "Which continent is the Sahara Desert on?", "options": ["Africa", "Asia", "Australia", "South America"] },
+        { "prompt": "Country with the most time zones (incl. territories)", "options": ["France", "Russia", "United States", "United Kingdom"] },
+        { "prompt": "Smallest country in the world by area", "options": ["Vatican City", "Monaco", "San Marino", "Liechtenstein"] },
+        { "prompt": "Lake Baikal — the world's deepest lake — is in which country?", "options": ["Russia", "Mongolia", "Kazakhstan", "China"] }
+      ]
+    },
+    {
+      "name": "Science",
+      "questions": [
+        { "prompt": "Chemical symbol for gold", "options": ["Au", "Ag", "Go", "Gd"] },
+        { "prompt": "How many planets are in our solar system?", "options": ["8", "7", "9", "10"] },
+        { "prompt": "Planet with the strongest surface gravity", "options": ["Jupiter", "Saturn", "Neptune", "Earth"] },
+        { "prompt": "Who proposed the three laws of planetary motion?", "options": ["Johannes Kepler", "Isaac Newton", "Galileo Galilei", "Tycho Brahe"] },
+        { "prompt": "Element with atomic number 79", "options": ["Gold", "Silver", "Mercury", "Platinum"] }
+      ]
+    },
+    {
+      "name": "Movies",
+      "questions": [
+        { "prompt": "Director of 'Pulp Fiction'", "options": ["Quentin Tarantino", "Martin Scorsese", "Paul Thomas Anderson", "The Coen Brothers"] },
+        { "prompt": "Year 'The Matrix' was released", "options": ["1999", "1997", "2000", "2001"] },
+        { "prompt": "First Pixar feature film", "options": ["Toy Story", "A Bug's Life", "Monsters, Inc.", "Finding Nemo"] },
+        { "prompt": "Studio behind 'Spirited Away'", "options": ["Studio Ghibli", "Toei Animation", "Studio Pierrot", "Madhouse"] },
+        { "prompt": "Lead actor in 'Mad Max: Fury Road' (2015)", "options": ["Tom Hardy", "Tom Hiddleston", "Mel Gibson", "Chris Hemsworth"] }
+      ]
+    },
+    {
+      "name": "Music",
+      "questions": [
+        { "prompt": "Composer of 'The Four Seasons'", "options": ["Antonio Vivaldi", "Johann Sebastian Bach", "Wolfgang Amadeus Mozart", "George Frideric Handel"] },
+        { "prompt": "Band that wrote 'Bohemian Rhapsody'", "options": ["Queen", "Led Zeppelin", "The Rolling Stones", "Pink Floyd"] },
+        { "prompt": "How many strings on a standard violin?", "options": ["4", "5", "6", "7"] },
+        { "prompt": "Beyoncé's first solo studio album", "options": ["Dangerously in Love", "B'Day", "4", "Lemonade"] },
+        { "prompt": "Genre most associated with Miles Davis", "options": ["Jazz", "Blues", "Funk", "Soul"] }
+      ]
+    },
+    {
+      "name": "Sports",
+      "questions": [
+        { "prompt": "Number of players on a soccer team on the field per side", "options": ["11", "9", "10", "12"] },
+        { "prompt": "Sport in which you'd perform an 'axel'", "options": ["Figure skating", "Gymnastics", "Skateboarding", "Ice hockey"] },
+        { "prompt": "Host city of the 2024 Summer Olympics", "options": ["Paris", "Tokyo", "London", "Los Angeles"] },
+        { "prompt": "Country where the sport of curling originated", "options": ["Scotland", "Canada", "Sweden", "Norway"] },
+        { "prompt": "Distance of a marathon (to one decimal place)", "options": ["42.2 km", "40.0 km", "41.8 km", "43.5 km"] }
+      ]
+    }
+  ]
+}
